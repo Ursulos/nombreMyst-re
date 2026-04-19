@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎲Nombre mystère</title>
+    <link rel="stylesheet" href="public/css/style.css">
+</head>
+
+<body>
+    <div class="card">
+        <h1>🎲 Nombre Mystère</h1>
+        <p class="message" id="message">Devine un nombre entre 1 et 100 👀</p>
+
+        <input type="number" id="input" placeholder="Ton nombre...">
+        <button onclick="verifier()">Deviner</button>
+
+        <button onclick="resetGame()" style="margin-top:10px; display:none;" id="restart">Rejouer 🔄</button>
+
+        <p class="essais">Essais : <span id="essais">0</span></p>
+    </div>
+<script src="public/js/script.js"></script>
+</body>
+
+</html>
